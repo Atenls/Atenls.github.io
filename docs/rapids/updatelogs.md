@@ -244,7 +244,7 @@
 <div class="little-tips" style="max-width: 500px; width: 100%; align-items: flex-start;">
   <div style="font-size:24px; line-height: 1;">📦</div>
   <div style="flex: 1; min-width: 0;">
-    <p style="line-height: 1.45; margin: 0;"><strong>RapidsUtils</strong> v261226<br>Author: <strong>Atenls</strong></p>
+    <p style="line-height: 1.45; margin: 0;"><strong>RapidsUtils</strong> v20261226-0750<br>Author: <strong>Atenls</strong></p>
     <p style="color:#aaa; font-size: 13px; line-height: 1.4; margin: 6px 0 0;">提供额外 HUD，展示更多局内常用信息。</p>
     <details class="mod-card-details">
       <summary>详细更新</summary>
@@ -253,13 +253,14 @@
         <li>装备栏中的技能冷却以环形倒计时显示。</li>
         <li>新增三种快捷栏与经验条布局，可调整跨服玩家的显示透明度。</li>
         <li>简化装备与套装属性对比，法力值改为整数显示。</li>
+        <li>装备对比新增六系元素攻击、无属性抗性、全属性强化和全属性抗性的显示。</li>
       </ul>
     </details>
   </div>
   <div class="mod-card-actions">
-    <a class="download-btn green" href="/rapids/mods/rapidsutils-20261226-0038.jar" download>
+    <a class="download-btn green" href="/rapids/mods/rapidsutils-20261226-0750.jar" download>
       <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5a.75.75 0 0 1 .75.75v6.19l2.22-2.22a.75.75 0 1 1 1.06 1.06l-3.5 3.5a.75.75 0 0 1-1.06 0l-3.5-3.5a.75.75 0 0 1 1.06-1.06l2.22 2.22V2.25A.75.75 0 0 1 8 1.5Zm-5 10.25a.75.75 0 0 1 .75-.75h8.5a.75.75 0 0 1 0 1.5H3.75a.75.75 0 0 1-.75-.75Z"/></svg>
-      下载
+      下载最新版
     </a>
     <a class="download-btn github" href="https://github.com/Atenls/RapidsUtils" target="_blank" rel="noopener">
       <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82A7.65 7.65 0 0 1 8 4.51c.68.003 1.36.092 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
@@ -379,9 +380,9 @@
     </details>
   </div>
   <div class="mod-card-actions">
-    <a class="download-btn green" href="/rapids/mods/rapidsutils-20261024-0700.jar" download>
+    <a class="download-btn green" href="/rapids/mods/rapidsutils-20261226-0750.jar" download>
       <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5a.75.75 0 0 1 .75.75v6.19l2.22-2.22a.75.75 0 1 1 1.06 1.06l-3.5 3.5a.75.75 0 0 1-1.06 0l-3.5-3.5a.75.75 0 0 1 1.06-1.06l2.22 2.22V2.25A.75.75 0 0 1 8 1.5Zm-5 10.25a.75.75 0 0 1 .75-.75h8.5a.75.75 0 0 1 0 1.5H3.75a.75.75 0 0 1-.75-.75Z"/></svg>
-      下载
+      下载最新版
     </a>
     <a class="download-btn github" href="https://github.com/Atenls/RapidsUtils" target="_blank" rel="noopener">
       <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82A7.65 7.65 0 0 1 8 4.51c.68.003 1.36.092 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
@@ -478,9 +479,9 @@
     </details>
   </div>
   <div class="mod-card-actions">
-    <a class="download-btn green" href="/rapids/mods/rapidsutils-20260909-0730.jar" download>
+    <a class="download-btn green" href="/rapids/mods/rapidsutils-20261226-0750.jar" download>
       <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5a.75.75 0 0 1 .75.75v6.19l2.22-2.22a.75.75 0 1 1 1.06 1.06l-3.5 3.5a.75.75 0 0 1-1.06 0l-3.5-3.5a.75.75 0 0 1 1.06-1.06l2.22 2.22V2.25A.75.75 0 0 1 8 1.5Zm-5 10.25a.75.75 0 0 1 .75-.75h8.5a.75.75 0 0 1 0 1.5H3.75a.75.75 0 0 1-.75-.75Z"/></svg>
-      下载
+      下载最新版
     </a>
     <a class="download-btn github" href="https://github.com/Atenls/RapidsUtils" target="_blank" rel="noopener">
       <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82A7.65 7.65 0 0 1 8 4.51c.68.003 1.36.092 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
@@ -536,7 +537,7 @@
   </p>
   </div>
   
-  <a class="download-btn green" style="color: white; padding: inherit; border-radius: 0.75em;" href="/rapids/mods/rapidsutils-20260909-0730.jar" download>点击以下载</a> 
+  <a class="download-btn green" style="color: white; padding: inherit; border-radius: 0.75em;" href="/rapids/mods/rapidsutils-20261226-0750.jar" download>下载最新版</a>
 </div>
 
 - 新增了需要 Mod 联动的额外信息栏。
