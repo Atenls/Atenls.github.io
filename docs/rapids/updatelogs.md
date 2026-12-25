@@ -258,7 +258,7 @@
     </details>
   </div>
   <div class="mod-card-actions">
-    <a class="download-btn green" href="/rapids/mods/rapidsutils-20261226-0750.jar" download>
+    <a class="download-btn green" href="/rapids/mods/rapidsutils-20261226-0750.jar?v=0750" download>
       <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5a.75.75 0 0 1 .75.75v6.19l2.22-2.22a.75.75 0 1 1 1.06 1.06l-3.5 3.5a.75.75 0 0 1-1.06 0l-3.5-3.5a.75.75 0 0 1 1.06-1.06l2.22 2.22V2.25A.75.75 0 0 1 8 1.5Zm-5 10.25a.75.75 0 0 1 .75-.75h8.5a.75.75 0 0 1 0 1.5H3.75a.75.75 0 0 1-.75-.75Z"/></svg>
       下载最新版
     </a>
@@ -380,7 +380,7 @@
     </details>
   </div>
   <div class="mod-card-actions">
-    <a class="download-btn green" href="/rapids/mods/rapidsutils-20261226-0750.jar" download>
+    <a class="download-btn green" href="/rapids/mods/rapidsutils-20261226-0750.jar?v=0750" download>
       <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5a.75.75 0 0 1 .75.75v6.19l2.22-2.22a.75.75 0 1 1 1.06 1.06l-3.5 3.5a.75.75 0 0 1-1.06 0l-3.5-3.5a.75.75 0 0 1 1.06-1.06l2.22 2.22V2.25A.75.75 0 0 1 8 1.5Zm-5 10.25a.75.75 0 0 1 .75-.75h8.5a.75.75 0 0 1 0 1.5H3.75a.75.75 0 0 1-.75-.75Z"/></svg>
       下载最新版
     </a>
@@ -479,7 +479,7 @@
     </details>
   </div>
   <div class="mod-card-actions">
-    <a class="download-btn green" href="/rapids/mods/rapidsutils-20261226-0750.jar" download>
+    <a class="download-btn green" href="/rapids/mods/rapidsutils-20261226-0750.jar?v=0750" download>
       <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5a.75.75 0 0 1 .75.75v6.19l2.22-2.22a.75.75 0 1 1 1.06 1.06l-3.5 3.5a.75.75 0 0 1-1.06 0l-3.5-3.5a.75.75 0 0 1 1.06-1.06l2.22 2.22V2.25A.75.75 0 0 1 8 1.5Zm-5 10.25a.75.75 0 0 1 .75-.75h8.5a.75.75 0 0 1 0 1.5H3.75a.75.75 0 0 1-.75-.75Z"/></svg>
       下载最新版
     </a>
@@ -537,7 +537,7 @@
   </p>
   </div>
   
-  <a class="download-btn green" style="color: white; padding: inherit; border-radius: 0.75em;" href="/rapids/mods/rapidsutils-20261226-0750.jar" download>下载最新版</a>
+  <a class="download-btn green" style="color: white; padding: inherit; border-radius: 0.75em;" href="/rapids/mods/rapidsutils-20261226-0750.jar?v=0750" download>下载最新版</a>
 </div>
 
 - 新增了需要 Mod 联动的额外信息栏。
