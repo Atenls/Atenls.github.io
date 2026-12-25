@@ -241,11 +241,58 @@
 
 #### 2026/12/26
 
-- D4 武器模型展示
-  <br><video class="dp-image" src="/rapids/rapids_img/updatelogs/20261226_d4.webm" autoplay loop muted playsinline preload="auto"></video>
+<div class="little-tips" style="max-width: 500px; width: 100%; align-items: flex-start;">
+  <div style="font-size:24px; line-height: 1;">📦</div>
+  <div style="flex: 1; min-width: 0;">
+    <p style="line-height: 1.45; margin: 0;"><strong>RapidsUtils</strong> v261226<br>Author: <strong>Atenls</strong></p>
+    <p style="color:#aaa; font-size: 13px; line-height: 1.4; margin: 6px 0 0;">提供额外 HUD，展示更多局内常用信息。</p>
+    <details class="mod-card-details">
+      <summary>详细更新</summary>
+      <ul>
+        <li>在支持滚轮操作的菜单中，将鼠标悬停在选项上即可滚动切换。</li>
+        <li>装备栏中的技能冷却以环形倒计时显示。</li>
+        <li>新增三种快捷栏与经验条布局，可调整跨服玩家的显示透明度。</li>
+        <li>简化装备与套装属性对比，法力值改为整数显示。</li>
+      </ul>
+    </details>
+  </div>
+  <div class="mod-card-actions">
+    <a class="download-btn green" href="/rapids/mods/rapidsutils-20261226-0038.jar" download>
+      <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5a.75.75 0 0 1 .75.75v6.19l2.22-2.22a.75.75 0 1 1 1.06 1.06l-3.5 3.5a.75.75 0 0 1-1.06 0l-3.5-3.5a.75.75 0 0 1 1.06-1.06l2.22 2.22V2.25A.75.75 0 0 1 8 1.5Zm-5 10.25a.75.75 0 0 1 .75-.75h8.5a.75.75 0 0 1 0 1.5H3.75a.75.75 0 0 1-.75-.75Z"/></svg>
+      下载
+    </a>
+    <a class="download-btn github" href="https://github.com/Atenls/RapidsUtils" target="_blank" rel="noopener">
+      <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82A7.65 7.65 0 0 1 8 4.51c.68.003 1.36.092 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+      GitHub
+    </a>
+  </div>
+</div>
 
-- 野生水生作物模型展示
-  <br><img src="/rapids/rapids_img/updatelogs/20261226_aquatic_clumps.png" class="dp-image" alt="睡莲、香蒲、凤眼莲等六组野生水生作物" loading="lazy">
+- 重构了属性系统
+  - 现在武器/装备/技能可直接附带不同元素属性攻击，且你现可在一次攻击中触发多个元素属性伤害，并分别进行元素结算。
+  - 然而在 d1 ~ d3 的体验中，通常你不会感到具体的变动。
+  - 旧有的含属性武器仍将攻击以 `100%` 的比例转化至对应元素攻击。
+- 为「苔墟」副本相关进行了完善的前置工作：
+  - [X] 武器/装备设计
+    <br>相关武器模型：
+    <br><video class="dp-image" src="/rapids/rapids_img/updatelogs/20261226_d4.webm" autoplay loop muted playsinline preload="auto"></video>
+  - [X] 怪物设计
+  - [X] 材料设计
+  - [X] 天赋、打造、图鉴适配
+  - [ ] 未完成地图建设
+
+- 种植系统更新：
+  - 现在可以在主世界范围内采集到 `胡萝卜` `土豆` `白菜` 野生作物。
+  - 现在可以在主世界水域范围内采集到 `浮木` 及新的六类野生水生作物。
+    <br><img src="/rapids/rapids_img/updatelogs/20261226_aquatic_clumps.png" class="dp-image" alt="睡莲、香蒲、凤眼莲等六组野生水生作物" loading="lazy">
+
+- 重构了菜单，现将有更符合直觉的交互体验，且大部分菜单的响应更加即时。
+  - 将副本事务相关的操作由 主菜单 → 选择副本 → 具体内容 更改为直接选择副本并能进行切换。
+  - 在已安装新版 `RapidsUtils` 的情况下支持 `滚轮` 进行各类操作，如切换副本、选择难度等。
+- 重构了巡礼剑技能「回声雷鸣」的实现，大体上并无不同。修改了相关特效。
+- 对「铜制」及以上等级的种子机进行了优化，你现可在制种过程中取出已完成的部分种子，或填入更多果实。
+- 优化了作物机的工作逻辑，并进行了完善的原型测试与植物园适配。
+- 优化了副本事务相关的性能表现。
 
 ---
 
