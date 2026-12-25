@@ -239,6 +239,16 @@
 
 ---
 
+#### 2026/12/26
+
+- D4 武器模型展示
+  <br><video class="dp-image" src="/rapids/rapids_img/updatelogs/20261226_d4.webm" autoplay loop muted playsinline preload="auto"></video>
+
+- 野生水生作物模型展示
+  <br><img src="/rapids/rapids_img/updatelogs/20261226_aquatic_clumps.png" class="dp-image" alt="睡莲、香蒲、凤眼莲等六组野生水生作物" loading="lazy">
+
+---
+
 #### 2026/12/20
 
 - 更新了武器模型、植株模型，及部分其他美术资源
