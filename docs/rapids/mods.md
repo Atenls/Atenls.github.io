@@ -40,7 +40,10 @@
       <div class="info">
         <div class="name"><h2>RapidsMap</h2><small>2.3.0-rapids.5</small></div>
         <p>在小地图上寻找野生植物、浮木和副本宝箱。按 M 打开全屏地图，悬停查看名称与坐标，按 N 开关小地图。</p>
-        <a class="get" href="/rapids/mods/rapidsmap-2.3.0-rapids.5+fabric-1.21.11.jar?v=5" download>↓ &nbsp; 下载 RapidsMap · 1.57 MiB</a>
+        <a class="get" href="/rapids/mods/rapidsmap-2.3.0-rapids.5+fabric-1.21.11.jar?v=5" download>
+          <svg width="18" height="18" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5a.75.75 0 0 1 .75.75v6.19l2.22-2.22a.75.75 0 1 1 1.06 1.06l-3.5 3.5a.75.75 0 0 1-1.06 0l-3.5-3.5a.75.75 0 0 1 1.06-1.06l2.22 2.22V2.25A.75.75 0 0 1 8 1.5Zm-5 10.25a.75.75 0 0 1 .75-.75h8.5a.75.75 0 0 1 0 1.5H3.75a.75.75 0 0 1-.75-.75Z"/></svg>
+          下载 RapidsMap · 1.57 MiB
+        </a>
       </div>
     </article>
     <article style="--accent:#395ca5">
@@ -59,7 +62,10 @@
       <div class="info">
         <div class="name"><h2>RapidsUtils</h2><small>20261226-0750</small></div>
         <p>查看战斗状态、技能冷却和装备属性对比。自选快捷栏与经验条布局，在支持的菜单中用滚轮切换副本和难度。</p>
-        <a class="get" href="/rapids/mods/rapidsutils-20261226-0750.jar?v=0750" download>↓ &nbsp; 下载 RapidsUtils · 657 KiB</a>
+        <a class="get" href="/rapids/mods/rapidsutils-20261226-0750.jar?v=0750" download>
+          <svg width="18" height="18" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5a.75.75 0 0 1 .75.75v6.19l2.22-2.22a.75.75 0 1 1 1.06 1.06l-3.5 3.5a.75.75 0 0 1-1.06 0l-3.5-3.5a.75.75 0 0 1 1.06-1.06l2.22 2.22V2.25A.75.75 0 0 1 8 1.5Zm-5 10.25a.75.75 0 0 1 .75-.75h8.5a.75.75 0 0 1 0 1.5H3.75a.75.75 0 0 1-.75-.75Z"/></svg>
+          下载 RapidsUtils · 657 KiB
+        </a>
       </div>
     </article>
   </div>

@@ -241,7 +241,31 @@
 
 #### 2026/12/26
 
-[模组下载与安装说明 →](rapids/mods) · 新增 `RapidsMap`，可与 `RapidsUtils` 搭配使用。
+<div class="little-tips" style="max-width: 500px; width: 100%; align-items: flex-start;">
+  <div style="font-size:24px; line-height: 1;">📦</div>
+  <div style="flex: 1; min-width: 0;">
+    <p style="line-height: 1.45; margin: 0;"><strong>RapidsMap</strong> v2.3.0-rapids.5<br>原作 <strong>Velorise</strong> · 适配 <strong>Atenls</strong></p>
+    <p style="color:#aaa; font-size: 13px; line-height: 1.4; margin: 6px 0 0;">在小地图和全屏地图上标记附近的植物、浮木与副本资源。</p>
+    <details class="mod-card-details">
+      <summary>详细更新</summary>
+      <ul>
+        <li>按 M 打开全屏地图，悬停查看资源名称与坐标。按 N 开关小地图。</li>
+        <li>资源标记随路径点显示开关一起切换，显示范围由草木等级和副本专精决定。</li>
+        <li>可与 RapidsUtils 搭配使用。安装前请移出原版 Simple Map。</li>
+      </ul>
+    </details>
+  </div>
+  <div class="mod-card-actions">
+    <a class="download-btn green" href="/rapids/mods/rapidsmap-2.3.0-rapids.5+fabric-1.21.11.jar?v=5" download>
+      <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5a.75.75 0 0 1 .75.75v6.19l2.22-2.22a.75.75 0 1 1 1.06 1.06l-3.5 3.5a.75.75 0 0 1-1.06 0l-3.5-3.5a.75.75 0 0 1 1.06-1.06l2.22 2.22V2.25A.75.75 0 0 1 8 1.5Zm-5 10.25a.75.75 0 0 1 .75-.75h8.5a.75.75 0 0 1 0 1.5H3.75a.75.75 0 0 1-.75-.75Z"/></svg>
+      下载最新版
+    </a>
+    <a class="download-btn github" href="#/rapids/mods">
+      <svg viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path fill="none" d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg>
+      安装说明
+    </a>
+  </div>
+</div>
 
 - 新增生活技能「草木」，最高 100 级。首次登录时，已有的农田收获记录会自动折算为经验。
   - 手动收获和领取作物机产出都能获得经验，数值随作物品种变化。野外采集陆生植物每次获得 30 点，水生植物每次 60 点，浮木不给经验。
