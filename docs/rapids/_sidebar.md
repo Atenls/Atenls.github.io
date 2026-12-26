@@ -129,6 +129,7 @@
 
 * [首页](rapids/README)
 * [更新记录](rapids/updatelogs)
+* [模组下载](rapids/mods)
 * [设计](rapids/design)
 * [Rapids 服务条款](rapids/terms)
 

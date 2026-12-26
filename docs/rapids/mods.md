@@ -1,0 +1,78 @@
+<style>
+.rmods {max-width:940px;margin:28px auto 64px;color:#25384f;line-height:1.7}
+.rmods .eyebrow {font:700 12px/1.6 system-ui;letter-spacing:.16em;color:#366997}
+.rmods h1 {margin:6px 0 10px;font-size:clamp(30px,4vw,40px);line-height:1.3;letter-spacing:-.03em}
+.rmods p {margin:0;color:#54687b;line-height:1.75}
+.rmods .grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:20px;margin:28px 0}
+.rmods article {display:flex;flex-direction:column;border:1px solid #dce5ee;border-radius:20px;overflow:hidden;box-shadow:0 6px 22px #2546620b;background:white}
+.rmods .art {width:100%;display:block}
+.rmods .info {display:flex;flex-direction:column;flex:1;padding:22px;gap:12px}
+.rmods .name {display:flex;align-items:center;flex-wrap:wrap;gap:6px 12px}
+.rmods h2 {margin:0;font:700 23px/1.4 system-ui;color:#1b3047}
+.rmods small {font:500 13px system-ui;color:#526982}
+.rmods .info p {font-size:15px}
+.rmods a.get {display:flex;justify-content:center;align-items:center;gap:10px;background:var(--accent);border-radius:11px;padding:11px;color:white;text-decoration:none;margin-top:auto;font-size:15px;font-weight:600}
+.rmods a.get:hover {filter:brightness(.89)}
+.rmods a.get:focus-visible {outline:3px solid #ebb945;outline-offset:3px}
+.rmods .setup {padding:20px 24px;border-radius:16px;background:#f3f7fb;font-size:15px}
+.rmods .setup p {margin-top:6px}
+.rmods details {border-bottom:1px solid #dce5ee;padding:16px 4px}
+.rmods summary {cursor:pointer;font-weight:600}
+.rmods details p {margin-top:10px;font-size:15px}
+</style>
+
+<div class="rmods">
+  <div class="eyebrow">RAPIDS &nbsp; / &nbsp; FABRIC 1.21.11</div>
+  <h1>模组下载</h1>
+  <p>探索时找资源，战斗时看状态。两款客户端模组可以单独安装，也可以一起使用。</p>
+  <div class="grid">
+    <article style="--accent:#147562">
+      <svg class="art" viewBox="0 0 400 144" aria-hidden="true">
+        <rect width="400" height="144" fill="#dff5ef"/>
+        <path fill="#b5e5d2" d="M0 66h40V50h30V34h62v20h30v14h90V42h56V26h48v20h44v98H0Z"/>
+        <path fill="#78c7ac" d="M0 94h56V78h70v23h124V85h54V72h96v72H0Z"/>
+        <path fill="#42a18b" d="M0 112h35V98h46v15h45v14h175v-19h46V94h53v50H0Z"/>
+        <path fill="#9ee2ed" d="M180 68h40v15h-19v14h44v16h31v18h-18v13H138v-14h58v-14h-34V90h18Z"/>
+        <path fill="#166f61" d="M200 99l-30-36a38 38 0 1 1 60 0Z" transform="translate(40 13) scale(.8)"/>
+        <circle cx="200" cy="45" r="20" fill="#fff"/>
+        <path fill="#f4b94e" d="M200 29l5 11 11 5-11 5-5 11-5-11-11-5 11-5Z"/>
+      </svg>
+      <div class="info">
+        <div class="name"><h2>RapidsMap</h2><small>2.3.0-rapids.5</small></div>
+        <p>在小地图上寻找野生植物、浮木和副本宝箱。按 M 打开全屏地图，悬停查看名称与坐标，按 N 开关小地图。</p>
+        <a class="get" href="/rapids/mods/rapidsmap-2.3.0-rapids.5+fabric-1.21.11.jar?v=5" download>↓ &nbsp; 下载 RapidsMap · 1.57 MiB</a>
+      </div>
+    </article>
+    <article style="--accent:#395ca5">
+      <svg class="art" viewBox="0 0 400 144" aria-hidden="true">
+        <rect width="400" height="144" fill="#e6edff"/>
+        <path fill="#cfddfb" d="M0 50h34v17h40V48h36V34h45v86h130V60h47V38h35v22h33v84H0Z"/>
+        <path fill="#afc6f1" d="M0 85h52v17h40v15h211v-14h43V83h54v61H0Z"/>
+        <rect x="96" y="29" width="208" height="94" rx="15" fill="#809fda"/>
+        <rect x="96" y="23" width="208" height="94" rx="15" fill="#263f70"/>
+        <path fill="#ff8695" d="M116 45h6v-6h12v6h6v-6h12v6h6v17h-6v6h-6v6h-6v6h-6v-6h-6v-6h-6v-6h-6Z"/>
+        <path stroke="#516fa3" stroke-width="10" d="M176 48h108M176 70h108M116 96h168"/>
+        <path stroke="#ff8695" stroke-width="10" d="M176 48h86"/>
+        <path stroke="#82ccff" stroke-width="10" d="M176 70h65"/>
+        <path stroke="#95ebca" stroke-width="10" d="M116 96h130"/>
+      </svg>
+      <div class="info">
+        <div class="name"><h2>RapidsUtils</h2><small>20261226-0750</small></div>
+        <p>查看战斗状态、技能冷却和装备属性对比。自选快捷栏与经验条布局，在支持的菜单中用滚轮切换副本和难度。</p>
+        <a class="get" href="/rapids/mods/rapidsutils-20261226-0750.jar?v=0750" download>↓ &nbsp; 下载 RapidsUtils · 657 KiB</a>
+      </div>
+    </article>
+  </div>
+  <div class="setup">
+    <strong>安装与更新</strong>
+    <p>两款通用环境为 Minecraft 1.21.11、Java 21 或更高版本、Fabric Loader 0.19.3+ 和对应游戏版本的 Fabric API 0.141.4+。</p>
+    <p>退出游戏，把下载的 JAR 放进当前实例的 <code>mods</code> 文件夹。更新时移出同款旧版，再启动游戏。</p>
+    <p><strong>已装 Simple Map？</strong> RapidsMap 基于 Velorise Simple Map，两者共用 <code>simplemap</code> ID，只能保留一个。</p>
+  </div>
+  <details>
+    <summary>地图上看不到资源？</summary>
+    <p>先检查地图的路径点显示开关。附近有可采集的资源，且技能或专精达到对应等级时，地图才会显示标记。</p>
+    <p><strong>野外</strong>　草木 5 级显示陆生植物，10 级增加浮木，20 级增加水生植物。范围从 16 格起，每 10 级增加 8 格，最多 64 格。</p>
+    <p><strong>副本</strong>　以当前副本「搜掠本能」和「宝藏眷顾」中较低的等级为准。Ⅰ 级可见 16 格内的普通宝箱，Ⅱ 级增加碎石并扩至 24 格，Ⅲ 级增加稀有宝箱，Ⅳ 级扩至 32 格。</p>
+  </details>
+</div>
