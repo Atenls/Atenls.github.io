@@ -11,6 +11,11 @@
 .rmods h2 {margin:0;font:700 23px/1.4 system-ui;color:#1b3047}
 .rmods small {font:500 13px system-ui;color:#526982}
 .rmods .info p {font-size:15px}
+.rmods .models {margin:30px 0 18px}
+.rmods .models p {margin:8px 0 14px;font-size:15px}
+.rmods .models img {display:block;width:100%;height:auto;border-radius:14px}
+.rmods .models figcaption {margin-top:8px;font-size:13px;color:#526982;text-align:center}
+.rmods details[open] {box-sizing:border-box;width:100%;max-width:100%}
 .rmods a.get {display:flex;justify-content:center;align-items:center;gap:10px;background:var(--accent);border-radius:11px;padding:11px;color:white;text-decoration:none;margin-top:auto;font-size:15px;font-weight:600}
 .rmods a.get:hover {filter:brightness(.89)}
 .rmods a.get:focus-visible {outline:3px solid #ebb945;outline-offset:3px}
@@ -24,7 +29,7 @@
 <div class="rmods">
   <div class="eyebrow">RAPIDS &nbsp; / &nbsp; FABRIC 1.21.11</div>
   <h1>模组下载</h1>
-  <p>探索时找资源，战斗时看状态。两款客户端模组可以单独安装，也可以一起使用。</p>
+  <p>用 RapidsMap 找资源，用 RapidsUtils 看怪物动作和战斗状态。两款模组可单独安装，也可搭配使用。</p>
   <div class="grid">
     <article style="--accent:#147562">
       <svg class="art" viewBox="0 0 400 144" aria-hidden="true">
@@ -39,7 +44,8 @@
       </svg>
       <div class="info">
         <div class="name"><h2>RapidsMap</h2><small>2.3.0-rapids.5</small></div>
-        <p>在小地图上寻找野生植物、浮木和副本宝箱。按 M 打开全屏地图，悬停查看名称与坐标，按 N 开关小地图。</p>
+        <p>在小地图上寻找野生植物、浮木、副本宝箱和碎石。</p>
+        <p>按 M 打开全屏地图，将鼠标悬停在标记上查看名称和坐标。按 N 开关小地图。</p>
         <a class="get" href="/rapids/mods/rapidsmap-2.3.0-rapids.5+fabric-1.21.11.jar?v=5" download>
           <svg width="18" height="18" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5a.75.75 0 0 1 .75.75v6.19l2.22-2.22a.75.75 0 1 1 1.06 1.06l-3.5 3.5a.75.75 0 0 1-1.06 0l-3.5-3.5a.75.75 0 0 1 1.06-1.06l2.22 2.22V2.25A.75.75 0 0 1 8 1.5Zm-5 10.25a.75.75 0 0 1 .75-.75h8.5a.75.75 0 0 1 0 1.5H3.75a.75.75 0 0 1-.75-.75Z"/></svg>
           下载 RapidsMap · 1.57 MiB
@@ -61,7 +67,8 @@
       </svg>
       <div class="info">
         <div class="name"><h2>RapidsUtils</h2><small>20261227-0805</small></div>
-        <p>显示副本怪物的专属模型与战斗动作，查看战斗状态、技能冷却和装备属性对比。自选快捷栏与经验条布局，在支持的菜单中用滚轮切换副本和难度。</p>
+        <p>25 套副本怪物模型，配有攻击、受击和技能动作。</p>
+        <p>查看技能冷却和装备属性对比，自选快捷栏与经验条布局。在支持的菜单中用滚轮切换副本和难度。</p>
         <a class="get" href="/rapids/mods/rapidsutils-20261227-0805.jar?v=0805" download>
           <svg width="18" height="18" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5a.75.75 0 0 1 .75.75v6.19l2.22-2.22a.75.75 0 1 1 1.06 1.06l-3.5 3.5a.75.75 0 0 1-1.06 0l-3.5-3.5a.75.75 0 0 1 1.06-1.06l2.22 2.22V2.25A.75.75 0 0 1 8 1.5Zm-5 10.25a.75.75 0 0 1 .75-.75h8.5a.75.75 0 0 1 0 1.5H3.75a.75.75 0 0 1-.75-.75Z"/></svg>
           下载 RapidsUtils · 1.56 MiB
@@ -71,10 +78,24 @@
   </div>
   <div class="setup">
     <strong>安装与更新</strong>
-    <p>两款通用环境为 Minecraft 1.21.11、Java 21 或更高版本、Fabric Loader 0.19.3+ 和对应游戏版本的 Fabric API 0.141.4+。</p>
+    <p>两款模组共用的运行环境为 Minecraft 1.21.11、Java 21+、Fabric Loader 0.19.3+ 和适用于该游戏版本的 Fabric API 0.141.4+。</p>
     <p>退出游戏，把下载的 JAR 放进当前实例的 <code>mods</code> 文件夹。更新时移出同款旧版，再启动游戏。</p>
+    <p><strong>安装 RapidsUtils</strong>　已内置 GeckoLib、怪物模型和贴图，无需另装模型资源包。</p>
     <p><strong>已装 Simple Map？</strong> RapidsMap 基于 Velorise Simple Map，两者共用 <code>simplemap</code> ID，只能保留一个。</p>
   </div>
+  <section class="models" aria-labelledby="rapids-mob-preview">
+    <h2 id="rapids-mob-preview">副本怪物预览</h2>
+    <p>四个副本中，从普通怪物到首领都有各自的外观和动作。河隘射手会抬弓瞄准，震垣驭手会和胯下的蛮牛一起蓄力冲锋。</p>
+    <figure>
+      <img src="/rapids/rapids_img/20261227_rapidsutils_mobs.png" width="1240" height="408" loading="lazy" alt="从左到右依次为峡谷的嶙骨僵尸、河隘射手、骑着震垣蛮牛的谷垣震垣驭手、苔墟的花毒祭司">
+      <figcaption>RapidsUtils 游戏内截图 · 点击图片放大</figcaption>
+    </figure>
+  </section>
+  <details>
+    <summary>能听到受击声，为什么怪物还是原版外观？</summary>
+    <p>骨裂、木头和铁甲的撞击声由服务器播放，使用游戏自带的音效。新模型和动作需要在客户端安装 RapidsUtils，单独安装 RapidsMap 不会改变怪物外观。</p>
+    <p>检查当前游戏实例的 <code>mods</code> 文件夹，确认只保留上方版本的 RapidsUtils。更新后重启游戏，再进入副本查看。</p>
+  </details>
   <details>
     <summary>地图上看不到资源？</summary>
     <p>先检查地图的路径点显示开关。附近有可采集的资源，且技能或专精达到对应等级时，地图才会显示标记。</p>
