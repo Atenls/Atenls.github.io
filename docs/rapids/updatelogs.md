@@ -248,7 +248,7 @@
     <p style="color:#aaa; font-size: 13px; line-height: 1.4; margin: 6px 0 0;">新增峡谷、河隘、谷垣和苔墟的怪物模型与战斗动作。</p>
   </div>
   <div class="mod-card-actions">
-    <a class="download-btn green" href="/rapids/mods/rapidsutils-20261227-0805.jar?v=0805" download>
+    <a class="download-btn green" href="/rapids/mods/rapidsutils-20261227-0805.jar?v=1dc0cec66b" download>
       <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5a.75.75 0 0 1 .75.75v6.19l2.22-2.22a.75.75 0 1 1 1.06 1.06l-3.5 3.5a.75.75 0 0 1-1.06 0l-3.5-3.5a.75.75 0 0 1 1.06-1.06l2.22 2.22V2.25A.75.75 0 0 1 8 1.5Zm-5 10.25a.75.75 0 0 1 .75-.75h8.5a.75.75 0 0 1 0 1.5H3.75a.75.75 0 0 1-.75-.75Z"/></svg>
       下载最新版
     </a>
@@ -259,6 +259,7 @@
   </div>
 </div>
 
+- 在峡谷、河隘、谷垣和苔墟开宝箱时，有机会遇到铜牙箱怪、噬金箱兽或紫晶箱王。稀有宝箱更容易引来强敌，击败后可获得本副本材料和通用材料。已安装同版本的玩家请重新下载上方的 `RapidsUtils`，替换旧文件即可看到这三只宝箱怪。
 - 四个副本共新增 25 套怪物模型，覆盖普通怪物、精英、精英体和首领。
   - 河隘射手拉弓、花毒祭司施放花毒时都有对应的动作。谷垣的震垣驭手与震垣蛮牛分别建模，蓄力后同步冲锋。
   - 怪物受击时会做出反应。打中嶙骨僵尸能听到骨裂声，击中覆苔守卫和镇岳玄犀则分别是木头和铁甲的撞击声。
@@ -338,7 +339,7 @@
     </details>
   </div>
   <div class="mod-card-actions">
-    <a class="download-btn green" href="/rapids/mods/rapidsutils-20261227-0805.jar?v=0805" download>
+    <a class="download-btn green" href="/rapids/mods/rapidsutils-20261227-0805.jar?v=1dc0cec66b" download>
       <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5a.75.75 0 0 1 .75.75v6.19l2.22-2.22a.75.75 0 1 1 1.06 1.06l-3.5 3.5a.75.75 0 0 1-1.06 0l-3.5-3.5a.75.75 0 0 1 1.06-1.06l2.22 2.22V2.25A.75.75 0 0 1 8 1.5Zm-5 10.25a.75.75 0 0 1 .75-.75h8.5a.75.75 0 0 1 0 1.5H3.75a.75.75 0 0 1-.75-.75Z"/></svg>
       下载最新版
     </a>
@@ -487,7 +488,7 @@
     </details>
   </div>
   <div class="mod-card-actions">
-    <a class="download-btn green" href="/rapids/mods/rapidsutils-20261227-0805.jar?v=0805" download>
+    <a class="download-btn green" href="/rapids/mods/rapidsutils-20261227-0805.jar?v=1dc0cec66b" download>
       <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5a.75.75 0 0 1 .75.75v6.19l2.22-2.22a.75.75 0 1 1 1.06 1.06l-3.5 3.5a.75.75 0 0 1-1.06 0l-3.5-3.5a.75.75 0 0 1 1.06-1.06l2.22 2.22V2.25A.75.75 0 0 1 8 1.5Zm-5 10.25a.75.75 0 0 1 .75-.75h8.5a.75.75 0 0 1 0 1.5H3.75a.75.75 0 0 1-.75-.75Z"/></svg>
       下载最新版
     </a>
@@ -586,7 +587,7 @@
     </details>
   </div>
   <div class="mod-card-actions">
-    <a class="download-btn green" href="/rapids/mods/rapidsutils-20261227-0805.jar?v=0805" download>
+    <a class="download-btn green" href="/rapids/mods/rapidsutils-20261227-0805.jar?v=1dc0cec66b" download>
       <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5a.75.75 0 0 1 .75.75v6.19l2.22-2.22a.75.75 0 1 1 1.06 1.06l-3.5 3.5a.75.75 0 0 1-1.06 0l-3.5-3.5a.75.75 0 0 1 1.06-1.06l2.22 2.22V2.25A.75.75 0 0 1 8 1.5Zm-5 10.25a.75.75 0 0 1 .75-.75h8.5a.75.75 0 0 1 0 1.5H3.75a.75.75 0 0 1-.75-.75Z"/></svg>
       下载最新版
     </a>
@@ -644,7 +645,7 @@
   </p>
   </div>
   
-  <a class="download-btn green" style="color: white; padding: inherit; border-radius: 0.75em;" href="/rapids/mods/rapidsutils-20261227-0805.jar?v=0805" download>下载最新版</a>
+  <a class="download-btn green" style="color: white; padding: inherit; border-radius: 0.75em;" href="/rapids/mods/rapidsutils-20261227-0805.jar?v=1dc0cec66b" download>下载最新版</a>
 </div>
 
 - 新增了需要 Mod 联动的额外信息栏。
