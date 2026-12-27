@@ -67,8 +67,8 @@
       </svg>
       <div class="info">
         <div class="name"><h2>RapidsUtils</h2><small>20261227-0805</small></div>
-        <p>25 套副本怪物模型，配有攻击、受击和技能动作。</p>
-        <p>查看技能冷却和装备属性对比，自选快捷栏与经验条布局。在支持的菜单中用滚轮切换副本和难度。</p>
+        <p>更好的 Rapids 游戏体验。</p>
+        <p>丰富信息 HUD、怪物模型、音效、技能冷却、装备属性对比，以及自选快捷栏与经验条布局。以及菜单用滚轮交互。</p>
         <a class="get" href="/rapids/mods/rapidsutils-20261227-0805.jar?v=0805" download>
           <svg width="18" height="18" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5a.75.75 0 0 1 .75.75v6.19l2.22-2.22a.75.75 0 1 1 1.06 1.06l-3.5 3.5a.75.75 0 0 1-1.06 0l-3.5-3.5a.75.75 0 0 1 1.06-1.06l2.22 2.22V2.25A.75.75 0 0 1 8 1.5Zm-5 10.25a.75.75 0 0 1 .75-.75h8.5a.75.75 0 0 1 0 1.5H3.75a.75.75 0 0 1-.75-.75Z"/></svg>
           下载 RapidsUtils · 1.56 MiB
