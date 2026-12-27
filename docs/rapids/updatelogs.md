@@ -239,6 +239,33 @@
 
 ---
 
+#### 2026/12/27
+
+<div class="little-tips" style="max-width: 500px; width: 100%; align-items: flex-start;">
+  <div style="font-size:24px; line-height: 1;">📦</div>
+  <div style="flex: 1; min-width: 0;">
+    <p style="line-height: 1.45; margin: 0;"><strong>RapidsUtils</strong> v20261227-0805<br>Author: <strong>Atenls</strong></p>
+    <p style="color:#aaa; font-size: 13px; line-height: 1.4; margin: 6px 0 0;">新增峡谷、河隘、谷垣和苔墟的怪物模型与战斗动作。</p>
+  </div>
+  <div class="mod-card-actions">
+    <a class="download-btn green" href="/rapids/mods/rapidsutils-20261227-0805.jar?v=0805" download>
+      <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5a.75.75 0 0 1 .75.75v6.19l2.22-2.22a.75.75 0 1 1 1.06 1.06l-3.5 3.5a.75.75 0 0 1-1.06 0l-3.5-3.5a.75.75 0 0 1 1.06-1.06l2.22 2.22V2.25A.75.75 0 0 1 8 1.5Zm-5 10.25a.75.75 0 0 1 .75-.75h8.5a.75.75 0 0 1 0 1.5H3.75a.75.75 0 0 1-.75-.75Z"/></svg>
+      下载最新版
+    </a>
+    <a class="download-btn github" href="https://github.com/Atenls/RapidsUtils" target="_blank" rel="noopener">
+      <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82A7.65 7.65 0 0 1 8 4.51c.68.003 1.36.092 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+      GitHub
+    </a>
+  </div>
+</div>
+
+- 四个副本共新增 25 套怪物模型，覆盖普通怪物、精英、精英体和首领。
+  - 河隘射手拉弓、花毒祭司施放花毒时都有对应的动作。谷垣的震垣驭手与震垣蛮牛分别建模，蓄力后同步冲锋。
+  - 怪物受击时会做出反应。打中嶙骨僵尸能听到骨裂声，击中覆苔守卫和镇岳玄犀则分别是木头和铁甲的撞击声。
+- 更新上方的 RapidsUtils 即可看到新模型和动作。受击音效使用游戏自带的声音，无需额外安装资源包。
+
+---
+
 #### 2026/12/26
 
 <div class="little-tips" style="max-width: 500px; width: 100%; align-items: flex-start;">
@@ -290,7 +317,7 @@
     </details>
   </div>
   <div class="mod-card-actions">
-    <a class="download-btn green" href="/rapids/mods/rapidsutils-20261226-0750.jar?v=0750" download>
+    <a class="download-btn green" href="/rapids/mods/rapidsutils-20261227-0805.jar?v=0805" download>
       <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5a.75.75 0 0 1 .75.75v6.19l2.22-2.22a.75.75 0 1 1 1.06 1.06l-3.5 3.5a.75.75 0 0 1-1.06 0l-3.5-3.5a.75.75 0 0 1 1.06-1.06l2.22 2.22V2.25A.75.75 0 0 1 8 1.5Zm-5 10.25a.75.75 0 0 1 .75-.75h8.5a.75.75 0 0 1 0 1.5H3.75a.75.75 0 0 1-.75-.75Z"/></svg>
       下载最新版
     </a>
@@ -459,7 +486,7 @@
     </details>
   </div>
   <div class="mod-card-actions">
-    <a class="download-btn green" href="/rapids/mods/rapidsutils-20261226-0750.jar?v=0750" download>
+    <a class="download-btn green" href="/rapids/mods/rapidsutils-20261227-0805.jar?v=0805" download>
       <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5a.75.75 0 0 1 .75.75v6.19l2.22-2.22a.75.75 0 1 1 1.06 1.06l-3.5 3.5a.75.75 0 0 1-1.06 0l-3.5-3.5a.75.75 0 0 1 1.06-1.06l2.22 2.22V2.25A.75.75 0 0 1 8 1.5Zm-5 10.25a.75.75 0 0 1 .75-.75h8.5a.75.75 0 0 1 0 1.5H3.75a.75.75 0 0 1-.75-.75Z"/></svg>
       下载最新版
     </a>
@@ -558,7 +585,7 @@
     </details>
   </div>
   <div class="mod-card-actions">
-    <a class="download-btn green" href="/rapids/mods/rapidsutils-20261226-0750.jar?v=0750" download>
+    <a class="download-btn green" href="/rapids/mods/rapidsutils-20261227-0805.jar?v=0805" download>
       <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5a.75.75 0 0 1 .75.75v6.19l2.22-2.22a.75.75 0 1 1 1.06 1.06l-3.5 3.5a.75.75 0 0 1-1.06 0l-3.5-3.5a.75.75 0 0 1 1.06-1.06l2.22 2.22V2.25A.75.75 0 0 1 8 1.5Zm-5 10.25a.75.75 0 0 1 .75-.75h8.5a.75.75 0 0 1 0 1.5H3.75a.75.75 0 0 1-.75-.75Z"/></svg>
       下载最新版
     </a>
@@ -616,7 +643,7 @@
   </p>
   </div>
   
-  <a class="download-btn green" style="color: white; padding: inherit; border-radius: 0.75em;" href="/rapids/mods/rapidsutils-20261226-0750.jar?v=0750" download>下载最新版</a>
+  <a class="download-btn green" style="color: white; padding: inherit; border-radius: 0.75em;" href="/rapids/mods/rapidsutils-20261227-0805.jar?v=0805" download>下载最新版</a>
 </div>
 
 - 新增了需要 Mod 联动的额外信息栏。
