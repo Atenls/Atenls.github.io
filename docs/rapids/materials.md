@@ -123,6 +123,7 @@
 .rapids-materials .material-entry.valley { --route: #5969b0; }
 .rapids-materials .material-entry.river { --route: #348f8a; }
 .rapids-materials .material-entry.ridge { --route: #6862ad; }
+.rapids-materials .material-entry.moss { --route: #487641; }
 
 .rapids-materials .material-entry h3 {
   margin-bottom: .35em;
@@ -390,6 +391,55 @@
     </article>
   </div>
 
+  ## 苔墟材料
+
+  <p class="small">露苔绒、裂纹砖片和荆棘刺合计为「苔墟寻常材料」。缠根古卫和万芳之主都有机会掉落余芳图纸、苔墟戒指和苔墟项链。</p>
+
+  <div class="material-list">
+    <article class="material-entry moss">
+      <h3>露苔绒 <span class="rarity common">寻常</span></h3>
+      <div class="meta"><span>标价 66 E</span><span>普通怪物 / Elite / 缠根古卫</span></div>
+      <blockquote>从断墙背阴处采下的细绒，深夜里仍托着清晨的露珠。</blockquote>
+      <p class="usage"><strong>用途：</strong>可混用于历史回响和「余芳」打造。</p>
+    </article>
+    <article class="material-entry moss">
+      <h3>裂纹砖片 <span class="rarity common">寻常</span></h3>
+      <div class="meta"><span>标价 74 E</span><span>普通怪物 / Elite / 缠根古卫</span></div>
+      <blockquote>刻着半圈花纹的青砖，断口处挤出了一根细白的芽。</blockquote>
+      <p class="usage"><strong>用途：</strong>可混用于历史回响和「余芳」打造。</p>
+    </article>
+    <article class="material-entry moss">
+      <h3>荆棘刺 <span class="rarity common">寻常</span></h3>
+      <div class="meta"><span>标价 86 E</span><span>普通怪物 / Elite / 缠根古卫</span></div>
+      <blockquote>从藤弓上削下的倒刺，尖端凝着一滴墨绿色的汁液。</blockquote>
+      <p class="usage"><strong>用途：</strong>可混用于历史回响和「余芳」打造。</p>
+    </article>
+    <article class="material-entry moss">
+      <h3>花萤囊 <span class="rarity rare">稀有</span></h3>
+      <div class="meta"><span>标价 360 E</span><span>普通怪物 / Elite / 缠根古卫 / 万芳之主</span></div>
+      <blockquote>薄如蝉翼的金色小囊，轻轻一摇，里面便亮起一簇花粉。</blockquote>
+      <p class="usage"><strong>用途：</strong>余芳标准打造需要 36 个，高阶需要 64 个。</p>
+    </article>
+    <article class="material-entry moss">
+      <h3>守园铜印 <span class="rarity rare">稀有</span></h3>
+      <div class="meta"><span>标价 420 E</span><span>Elite / 缠根古卫 / 万芳之主</span></div>
+      <blockquote>沾满绿锈的铜印，印底刻着一扇半开的园门。</blockquote>
+      <p class="usage"><strong>用途：</strong>余芳标准打造需要 6 个，高阶需要 18 个。</p>
+    </article>
+    <article class="material-entry moss">
+      <h3>古树髓晶 <span class="rarity epic">史诗</span></h3>
+      <div class="meta"><span>标价 1920 E</span><span>Elite / 缠根古卫 / 万芳之主</span></div>
+      <blockquote>古树折断后流出的树髓，每逢春雨，晶体内就多出一道年轮。</blockquote>
+      <p class="usage"><strong>用途：</strong>余芳高阶打造需要 6 个。</p>
+    </article>
+    <article class="material-entry moss">
+      <h3>万芳心种 <span class="rarity legendary">传奇</span></h3>
+      <div class="meta"><span>标价 4500 E</span><span>破晓 · 万芳之主</span></div>
+      <blockquote>花冠凋落时留下的唯一一粒种子，贴近耳边，能听见整座花园的心跳。</blockquote>
+      <p class="usage"><strong>用途：</strong>余芳 Lv.75 高阶打造需要 2 个，Lv.80 高阶配方需要 3 个（暂未开放）。</p>
+    </article>
+  </div>
+
   ## 图纸、装备与打造台
 
   <p>材料图鉴也记录与材料直接相连的制作线。击杀掉落和结算领取的装备属于路线基础装备；高阶套装需要在打造台完成。</p>
@@ -402,6 +452,7 @@
       <tr><td>峡谷</td><td>风之形</td><td>Lv.5 ~ 20</td><td>弓、长剑</td><td>长剑、法杖、弓、头盔、护甲、护腿、靴子</td></tr>
       <tr><td>河隘</td><td>河雾</td><td>Lv.25 ~ 40</td><td>法杖</td><td>长剑、法杖、弓、头盔、护甲、护腿、靴子</td></tr>
       <tr><td>谷垣</td><td>空庭</td><td>Lv.45 ~ 60</td><td>长剑</td><td>长剑、法杖、弓、头盔、护甲、护腿、靴子</td></tr>
+      <tr><td>苔墟</td><td>余芳</td><td>Lv.65 ~ 80</td><td>弓（暮色春光）</td><td>长剑、法杖、弓、头盔、护甲、护腿、靴子</td></tr>
     </tbody>
   </table>
 
@@ -410,6 +461,7 @@
     <li><strong>峡谷：</strong>对应等级 1 张风之形图纸、6 个风蚀晶簇、36 个风蚀石核，以及 192 个峡谷寻常材料。</li>
     <li><strong>河隘：</strong>对应等级 1 张河雾图纸、6 个水封行札、36 个渡痕铜片，以及 192 个河隘寻常材料。</li>
     <li><strong>谷垣：</strong>1 至 2 张对应等级的空庭图纸、6 个沉湖铜钥、36 个青釉门铭，以及 192 个谷垣寻常材料。</li>
+    <li><strong>苔墟：</strong>按 Lv.65 / 70 / 75 / 80 依次需要 1 / 1 / 2 / 2 张对应等级的余芳图纸，另需 6 个守园铜印、36 个花萤囊和 192 个苔墟寻常材料。</li>
   </ul>
 
   <h3>高阶配方</h3>
@@ -417,8 +469,21 @@
     <li><strong>峡谷：</strong>3 张对应等级图纸、6 个古崖髓石、18 个风蚀晶簇、64 个风蚀石核，以及 512 个峡谷寻常材料；等级 15/20 还分别需要 2/3 个苍风琉砂。</li>
     <li><strong>河隘：</strong>3 张对应等级图纸、6 个沉舟漆片、18 个水封行札、64 个渡痕铜片，以及 512 个河隘寻常材料；等级 35/40 还分别需要 2/3 个归途残铃。</li>
     <li><strong>谷垣：</strong>3 至 6 张对应等级图纸、6 个山镇绢契、18 个沉湖铜钥、64 个青釉门铭，以及 512 个谷垣寻常材料；等级 55/60 还分别需要 2/3 个镜湖心珀。</li>
+    <li><strong>苔墟：</strong>按 Lv.65 / 70 / 75 / 80 依次需要 3 / 3 / 4 / 6 张对应等级的余芳图纸，另需 6 个古树髓晶、18 个守园铜印、64 个花萤囊、512 个苔墟寻常材料和相应的 E。Lv.75 / 80 还需要 2 / 3 个万芳心种。</li>
     <li>高阶配方还需要 E，并要求对应路线的 Tier 6 通关记录；同一路线的前序配方至少打造 3 次后，才会开放「精雕细琢」配方。</li>
   </ul>
+
+  <h3>余芳打造条件</h3>
+  <p>下表中的难度均需以 Tier 6（Marvelous）通关。高阶打造还要求先完成 3 次同等级标准打造。两种打造均有 5% 概率获得特殊弓「暮色春光」。</p>
+  <table>
+    <thead><tr><th>装备等级</th><th>标准打造</th><th>高阶打造</th><th>高阶花费</th></tr></thead>
+    <tbody>
+      <tr><td>Lv.65</td><td>初涉</td><td>见闻</td><td>59,735 E</td></tr>
+      <tr><td>Lv.70</td><td>见闻</td><td>踏察</td><td>72,090 E</td></tr>
+      <tr><td>Lv.75</td><td>踏察</td><td>破晓</td><td>86,662 E</td></tr>
+      <tr><td>Lv.80</td><td>破晓</td><td>梦魇（暂未开放）</td><td>103,817 E</td></tr>
+    </tbody>
+  </table>
 
   <div class="note"><strong>收集建议：</strong>先把寻常材料当作路线通用库存，再根据想做的等级保留蓝色与紫色材料。Tier II 宝箱、Essence 和高 Tier 结算，是补齐稀有材料与图纸的主要途径；谷垣的镜湖心珀目前以 Tier II 宝箱为明确来源。</div>
 </div>

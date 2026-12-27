@@ -268,10 +268,10 @@
       <p class="lead">了解怪物的攻击方式、触发条件与应对方法。技能描述以当前服务器配置为准。</p>
     </div>
     <dl class="mob-atlas-identity">
-      <div><dt>当前收录</dt><dd>5 个怪物</dd></div>
-      <div><dt>资料区域</dt><dd>河隘 · 谷垣</dd></div>
+      <div><dt>当前收录</dt><dd>11 个怪物</dd></div>
+      <div><dt>资料区域</dt><dd>河隘 · 谷垣 · 苔墟</dd></div>
       <div><dt>信息范围</dt><dd>技能与机制</dd></div>
-      <div><dt>更新时间</dt><dd>2026/07/29</dd></div>
+      <div><dt>更新时间</dt><dd>2026/12/27</dd></div>
     </dl>
   </header>
   <nav class="mob-atlas-directory" aria-label="怪物索引">
@@ -281,6 +281,12 @@
     <a href="#/rapids/mobsinfo?id=晦渊司祭">晦渊司祭</a>
     <a href="#/rapids/mobsinfo?id=裂庭震兽">裂庭震兽</a>
     <a href="#/rapids/mobsinfo?id=镇岳玄犀">镇岳玄犀</a>
+    <a href="#/rapids/mobsinfo?id=苔墟遗兵">苔墟遗兵</a>
+    <a href="#/rapids/mobsinfo?id=荆棘射手">荆棘射手</a>
+    <a href="#/rapids/mobsinfo?id=覆苔守卫">覆苔守卫</a>
+    <a href="#/rapids/mobsinfo?id=花毒祭司">花毒祭司</a>
+    <a href="#/rapids/mobsinfo?id=缠根古卫">缠根古卫</a>
+    <a href="#/rapids/mobsinfo?id=万芳之主">万芳之主</a>
   </nav>
 
   ## 河雾怨魂
@@ -486,5 +492,95 @@
       </section>
     </div>
     <div class="mob-timing-note"><strong>循环说明：</strong>技能不是三次独立随机施放，而是固定按“牵引 → 震地 → 冲锋”执行。若没有 24 格内的有效目标，或技能仍在冷却，5 秒检查不会开始连段。</div>
+  </article>
+
+  ## 苔墟遗兵
+  <article class="mob-profile" style="--mob-accent:#65965e;--mob-accent-strong:#416d3b;--mob-accent-soft:#edf6eb">
+    <header class="mob-profile-header">
+      <p>普通近战怪物。看到挥砍动作时，向后退出 3 格范围。</p>
+    </header>
+    <div class="mob-skill-list">
+      <section class="mob-skill">
+        <div class="mob-skill-heading"><h4>折枝</h4><span>每 5.5 秒尝试</span></div>
+        <p>目标在 4 格内时蓄力 0.7 秒，对自身 3 格内的玩家造成 70% 近战伤害。</p>
+      </section>
+    </div>
+  </article>
+
+  ## 荆棘射手
+  <article class="mob-profile" style="--mob-accent:#65965e;--mob-accent-strong:#416d3b;--mob-accent-soft:#edf6eb">
+    <header class="mob-profile-header">
+      <p>普通远程怪物。沿花径的垂直方向横移，或借墙角挡箭。</p>
+    </header>
+    <div class="mob-skill-list">
+      <section class="mob-skill">
+        <div class="mob-skill-heading"><h4>棘矢</h4><span>每 3.75 秒尝试</span></div>
+        <p>瞄准 20 格内最近的玩家，0.4 秒后射出棘矢。命中造成 85% 魔法伤害。</p>
+      </section>
+    </div>
+  </article>
+
+  ## 覆苔守卫
+  <article class="mob-profile" style="--mob-accent:#65965e;--mob-accent-strong:#416d3b;--mob-accent-soft:#edf6eb">
+    <header class="mob-profile-header">
+      <p>Elite 近战怪物。留意身后的退路，避免被震入其他怪物的攻击范围。</p>
+    </header>
+    <div class="mob-skill-list">
+      <section class="mob-skill">
+        <div class="mob-skill-heading"><h4>震甲</h4><span>每 5.5 秒尝试</span></div>
+        <p>目标在 6 格内时蓄力 1.1 秒，对自身 4 格内的玩家造成 110% 近战伤害并击退。</p>
+      </section>
+    </div>
+  </article>
+
+  ## 花毒祭司
+  <article class="mob-profile" style="--mob-accent:#65965e;--mob-accent-strong:#416d3b;--mob-accent-soft:#edf6eb">
+    <header class="mob-profile-header">
+      <p>Elite 远程怪物。优先避开毒蕊，减速会让你更难逃出守卫的震甲范围。</p>
+    </header>
+    <div class="mob-skill-list">
+      <section class="mob-skill">
+        <div class="mob-skill-heading"><h4>毒蕊</h4><span>每 4.5 秒尝试</span></div>
+        <p>瞄准 20 格内最近的玩家，0.7 秒后发射毒蕊。命中造成 110% 魔法伤害，并附加 2 秒缓慢 I。</p>
+      </section>
+    </div>
+  </article>
+
+  ## 缠根古卫
+  <article class="mob-profile" style="--mob-accent:#65965e;--mob-accent-strong:#416d3b;--mob-accent-soft:#edf6eb">
+    <header class="mob-profile-header">
+      <p>苔墟花园的 Essence 怪物。被拉向古卫后立即向外跑，退出 6 格范围即可同时避开缠根和震甲。</p>
+    </header>
+    <div class="mob-skill-list">
+      <section class="mob-skill">
+        <div class="mob-skill-heading"><h4>缠根</h4><span>每 10.5 秒尝试</span></div>
+        <p>目标在 15 格内时，将自身 12 格内的玩家拉向中心。1.4 秒后对 6 格内的玩家造成 120% 近战伤害，并附加 1.75 秒缓慢 II。</p>
+      </section>
+      <section class="mob-skill">
+        <div class="mob-skill-heading"><h4>震甲</h4><span>每 6 秒尝试</span></div>
+        <p>目标在 6 格内时蓄力 1.1 秒，对自身 4 格内的玩家造成 110% 近战伤害并击退。</p>
+      </section>
+    </div>
+  </article>
+
+  ## 万芳之主
+  <article class="mob-profile" style="--mob-accent:#65965e;--mob-accent-strong:#416d3b;--mob-accent-soft:#edf6eb">
+    <header class="mob-profile-header">
+      <p>苔墟破晓难度的 Final 怪物，可在花台召唤。半血后看见第一轮落花仍要继续后撤，等第二轮结束再靠近。</p>
+    </header>
+    <div class="mob-skill-list">
+      <section class="mob-skill">
+        <div class="mob-skill-heading"><h4>缠根</h4><span>每 10 秒尝试</span></div>
+        <p>目标在 15 格内时，将自身 12 格内的玩家拉向中心。1.4 秒后对 6 格内的玩家造成 120% 近战伤害，并附加 1.75 秒缓慢 II。</p>
+      </section>
+      <section class="mob-skill">
+        <div class="mob-skill-heading"><h4>落英</h4><span>每 5.5 秒尝试</span></div>
+        <p>目标在 20 格内时蓄力 0.8 秒，向范围内每位玩家发射花刃。命中造成 75% 近战伤害。分散站位，避免横移时撞上队友方向的花刃。</p>
+      </section>
+      <section class="mob-skill">
+        <div class="mob-skill-heading"><h4>复花</h4><span>生命低于 50% · 每 8 秒尝试</span></div>
+        <p>起手 0.9 秒后对自身 3 格内的玩家造成 65% 近战伤害。再过 1.2 秒，范围扩大到 7 格，造成 95% 近战伤害。</p>
+      </section>
+    </div>
   </article>
 </div>

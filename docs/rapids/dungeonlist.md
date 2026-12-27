@@ -36,7 +36,7 @@
 
 .rapids-dungeon-list .index {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 12px;
   margin: 0 0 2.8em;
 }
@@ -59,6 +59,7 @@
 .rapids-dungeon-list .index a.valley { box-shadow: 0 0 3px #8090e060; }
 .rapids-dungeon-list .index a.river { box-shadow: 0 0 3px #70d0c860; }
 .rapids-dungeon-list .index a.ridge { box-shadow: 0 0 3px #7670d060; }
+.rapids-dungeon-list .index a.moss { box-shadow: 0 0 3px #65965e60; }
 
 .rapids-dungeon-list .index strong {
   display: block;
@@ -107,6 +108,7 @@
 .rapids-dungeon-entry.valley h3 { color: #5969b0; }
 .rapids-dungeon-entry.river h3 { color: #348f8a; }
 .rapids-dungeon-entry.ridge h3 { color: #6862ad; }
+.rapids-dungeon-entry.moss h3 { color: #487641; }
 
 .rapids-dungeon-entry .meta {
   display: flex;
@@ -165,6 +167,7 @@
     <a class="valley" href="#/rapids/dungeonlist#峡谷"><strong>峡谷</strong><span>初涉 · 见闻 · 踏察 · 破晓 · 梦魇</span></a>
     <a class="river" href="#/rapids/dungeonlist#河隘"><strong>河隘</strong><span>初涉 · 见闻 · 踏察 · 破晓 · 梦魇</span></a>
     <a class="ridge" href="#/rapids/dungeonlist#谷垣"><strong>谷垣</strong><span>初涉 · 见闻 · 踏察 · 破晓</span></a>
+    <a class="moss" href="#/rapids/dungeonlist?id=苔墟"><strong>苔墟</strong><span>初涉 · 见闻 · 踏察 · 破晓</span></a>
   </div>
 
   <div class="note">所有难度通过完成对应的回忆进度解锁。推荐等级是入口提示，不替代游戏内实时条件。</div>
@@ -280,5 +283,41 @@
     <div class="meta"><span class="status">当前开放</span><span>推荐等级 Lv.56</span></div>
     <blockquote>谷垣当前开放的最高难度，面向准备继续推进空庭装备路线的玩家。</blockquote>
     <p class="detail">该难度已配置常规怪物、Elite 与 Essence 的自然生成；历史回响召唤点目前未开放。</p>
+  </div>
+
+  ## 苔墟
+
+  <p>古老的石垣早已布满青苔，唯独春天从未离开。</p>
+
+  <p>在花园叩击历史回响可召唤缠根古卫。露苔绒、裂纹砖片和荆棘刺可以混合缴纳。破晓难度下，若想在花园和花台各召唤一次，请带足 <strong>96 个</strong>寻常材料。两个召唤点各有 5 分钟冷却。</p>
+  <p>梦魇与死魇暂未开放。可查阅<a href="#/rapids/mobsinfo?id=缠根古卫">怪物技能</a>和<a href="#/rapids/materials?id=苔墟材料">余芳打造需求</a>。</p>
+
+  <div class="rapids-dungeon-entry moss">
+    <h3>初涉 · Foray</h3>
+    <div class="meta"><span class="status">当前开放</span><span>入场等级 Lv.61</span></div>
+    <blockquote>繁花从裂缝间探出，掩去了旧日的道路。</blockquote>
+    <p class="detail"><strong>花园</strong> · 32 个苔墟寻常材料可召唤 Lv.65 缠根古卫（Essence）。</p>
+  </div>
+
+  <div class="rapids-dungeon-entry moss">
+    <h3>见闻 · Glimpse</h3>
+    <div class="meta"><span class="status">当前开放</span><span>入场等级 Lv.66</span></div>
+    <blockquote>一枚铜印落在门前，印底的花纹仍然清晰。</blockquote>
+    <p class="detail"><strong>花园</strong> · 32 个苔墟寻常材料可召唤 Lv.70 缠根古卫（Essence）。</p>
+  </div>
+
+  <div class="rapids-dungeon-entry moss">
+    <h3>踏察 · Traverse</h3>
+    <div class="meta"><span class="status">当前开放</span><span>入场等级 Lv.71</span></div>
+    <blockquote>荆棘丛中响起弓弦声，守园人还在巡夜。</blockquote>
+    <p class="detail"><strong>花园</strong> · 32 个苔墟寻常材料可召唤 Lv.75 缠根古卫（Essence）。</p>
+  </div>
+
+  <div class="rapids-dungeon-entry moss">
+    <h3>破晓 · Dawn</h3>
+    <div class="meta"><span class="status">当前开放</span><span>入场等级 Lv.76</span></div>
+    <blockquote>盘根抬起石阶，万芳之主在花冠下苏醒。</blockquote>
+    <p class="detail"><strong>花园</strong> · 32 个苔墟寻常材料可召唤 Lv.80 缠根古卫（Essence）。</p>
+    <p class="detail"><strong>花台</strong> · 64 个苔墟寻常材料可召唤 Lv.80 万芳之主（Final）。</p>
   </div>
 </div>
