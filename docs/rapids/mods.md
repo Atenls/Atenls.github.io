@@ -69,7 +69,7 @@
         <div class="name"><h2>RapidsUtils</h2><small>20261229-0123</small></div>
         <p>更好的 Rapids 游戏体验。</p>
         <p>丰富信息 HUD、怪物模型、音效、技能冷却、装备属性对比，以及自选快捷栏与经验条布局，支持滚轮切换菜单选项和鼠标悬停提示。</p>
-        <a class="get" href="/rapids/mods/rapidsutils-20261229-0123.jar?v=43269c40d9" download>
+        <a class="get" href="/rapids/mods/RapidsUtils.jar?v=1dc0cec66b" download>
           <svg width="18" height="18" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5a.75.75 0 0 1 .75.75v6.19l2.22-2.22a.75.75 0 1 1 1.06 1.06l-3.5 3.5a.75.75 0 0 1-1.06 0l-3.5-3.5a.75.75 0 0 1 1.06-1.06l2.22 2.22V2.25A.75.75 0 0 1 8 1.5Zm-5 10.25a.75.75 0 0 1 .75-.75h8.5a.75.75 0 0 1 0 1.5H3.75a.75.75 0 0 1-.75-.75Z"/></svg>
           下载 RapidsUtils · 1.60 MiB
         </a>
