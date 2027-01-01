@@ -434,9 +434,9 @@
     </article>
     <article class="material-entry moss">
       <h3>万芳心种 <span class="rarity legendary">传奇</span></h3>
-      <div class="meta"><span>标价 4500 E</span><span>破晓 · 万芳之主</span></div>
+      <div class="meta"><span>标价 4500 E</span><span>破晓、梦魇、死魇的万芳之主及苔墟 Tier II 宝箱</span></div>
       <blockquote>花冠凋落时留下的唯一一粒种子，贴近耳边，能听见整座花园的心跳。</blockquote>
-      <p class="usage"><strong>用途：</strong>余芳 Lv.75 高阶打造需要 2 个，Lv.80 高阶配方需要 3 个（暂未开放）。</p>
+      <p class="usage"><strong>用途：</strong>余芳 Lv.75 高阶打造需要 2 个，Lv.80 高阶打造需要 3 个。</p>
     </article>
   </div>
 
@@ -474,6 +474,7 @@
   </ul>
 
   <h3>余芳打造条件</h3>
+  <p>查看<a href="#/rapids/dungeonlist?id=苔墟">苔墟各难度的进入条件和首领召唤消耗</a>。</p>
   <p>下表中的难度均需以 Tier 6（Marvelous）通关。高阶打造还要求先完成 3 次同等级标准打造。两种打造均有 5% 概率获得特殊弓「暮色春光」。</p>
   <table>
     <thead><tr><th>装备等级</th><th>标准打造</th><th>高阶打造</th><th>高阶花费</th></tr></thead>
@@ -481,7 +482,7 @@
       <tr><td>Lv.65</td><td>初涉</td><td>见闻</td><td>59,735 E</td></tr>
       <tr><td>Lv.70</td><td>见闻</td><td>踏察</td><td>72,090 E</td></tr>
       <tr><td>Lv.75</td><td>踏察</td><td>破晓</td><td>86,662 E</td></tr>
-      <tr><td>Lv.80</td><td>破晓</td><td>梦魇（暂未开放）</td><td>103,817 E</td></tr>
+      <tr><td>Lv.80</td><td>破晓</td><td>梦魇</td><td>103,817 E</td></tr>
     </tbody>
   </table>
 

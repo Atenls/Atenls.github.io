@@ -289,7 +289,7 @@
     <a href="#/rapids/mobsinfo?id=万芳之主">万芳之主</a>
   </nav>
 
-  ## 河雾怨魂
+  ## 河雾怨魄
   <article class="mob-profile" style="--mob-accent:#348f8a;--mob-accent-strong:#256f6b;--mob-accent-soft:#e9f5f3">
     <header class="mob-profile-header">
     <p>河隘区域的 Essence 怪物。它擅长减速、贴近与聚拢玩家，距离过远或站位过密都会给它创造进攻机会。</p>
@@ -566,7 +566,7 @@
   ## 万芳之主
   <article class="mob-profile" style="--mob-accent:#65965e;--mob-accent-strong:#416d3b;--mob-accent-soft:#edf6eb">
     <header class="mob-profile-header">
-      <p>苔墟破晓难度的 Final 怪物，可在花台召唤。半血后看见第一轮落花仍要继续后撤，等第二轮结束再靠近。</p>
+      <p>可在<a href="#/rapids/dungeonlist?id=苔墟">苔墟花台</a>召唤的 Final 怪物。破晓、梦魇、死魇依次消耗 64、128、192 个苔墟寻常材料。半血后看见第一轮落花仍要继续后撤，等第二轮结束再靠近。</p>
     </header>
     <div class="mob-skill-list">
       <section class="mob-skill">

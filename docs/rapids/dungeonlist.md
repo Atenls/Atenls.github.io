@@ -164,13 +164,13 @@
   </div>
 
   <div class="index">
-    <a class="valley" href="#/rapids/dungeonlist#峡谷"><strong>峡谷</strong><span>初涉 · 见闻 · 踏察 · 破晓 · 梦魇</span></a>
-    <a class="river" href="#/rapids/dungeonlist#河隘"><strong>河隘</strong><span>初涉 · 见闻 · 踏察 · 破晓 · 梦魇</span></a>
-    <a class="ridge" href="#/rapids/dungeonlist#谷垣"><strong>谷垣</strong><span>初涉 · 见闻 · 踏察 · 破晓</span></a>
-    <a class="moss" href="#/rapids/dungeonlist?id=苔墟"><strong>苔墟</strong><span>初涉 · 见闻 · 踏察 · 破晓</span></a>
+    <a class="valley" href="#/rapids/dungeonlist?id=峡谷"><strong>峡谷</strong><span>初涉 · 见闻 · 踏察 · 破晓 · 梦魇 · 死魇</span></a>
+    <a class="river" href="#/rapids/dungeonlist?id=河隘"><strong>河隘</strong><span>初涉 · 见闻 · 踏察 · 破晓 · 梦魇 · 死魇</span></a>
+    <a class="ridge" href="#/rapids/dungeonlist?id=谷垣"><strong>谷垣</strong><span>初涉 · 见闻 · 踏察 · 破晓 · 梦魇 · 死魇</span></a>
+    <a class="moss" href="#/rapids/dungeonlist?id=苔墟"><strong>苔墟</strong><span>初涉 · 见闻 · 踏察 · 破晓 · 梦魇 · 死魇</span></a>
   </div>
 
-  <div class="note">所有难度通过完成对应的回忆进度解锁。推荐等级是入口提示，不替代游戏内实时条件。</div>
+  <div class="note">初涉至破晓需满足等级和回忆进度要求。梦魇要求同区域破晓以 Tier 6 通关 3 次，死魇要求梦魇以 Tier 6 通关 3 次。两档都要有指定首领的击杀记录。详见<a href="#/rapids/dungeonmechanics?id=进入与解锁">进入与解锁</a>。</div>
 
   ## 峡谷
 
@@ -214,6 +214,13 @@
     <p class="detail">峡谷的额外高阶难度。</p>
   </div>
 
+  <div class="rapids-dungeon-entry valley">
+    <h3>死魇 · DeathMare</h3>
+    <div class="meta"><span class="status">当前开放</span><span>入场等级 Lv.80</span></div>
+    <blockquote>死魇笼罩旧村，连影子都不再属于活人。</blockquote>
+    <p class="detail"><strong>洞穴</strong> · 48 个峡谷寻常材料可召唤 Lv.85 风蚀尸核（Essence）。</p>
+  </div>
+
   ## 河隘
 
   <p>两山夹峙，长河自隘口奔流而过。</p>
@@ -243,14 +250,21 @@
     <h3>破晓 · Dawn</h3>
     <div class="meta"><span class="status">当前开放</span><span>推荐等级 Lv.36</span></div>
     <blockquote>晨光从洞口照入，照见被水雾掩埋的出口。若能穿过群山，也许就能离开这段往事...</blockquote>
-    <p class="detail"><strong>历史回响：</strong>可消耗合计 32 个河隘寻常材料，于 <code>高台</code> 召唤 Essence 特殊怪。</p>
+    <p class="detail"><strong>历史回响：</strong>可消耗合计 32 个河隘寻常材料，于 <code>高台</code> 召唤河雾怨魄。另可在水面用 64 个河隘寻常材料召唤洞渊渡者。</p>
   </div>
 
   <div class="rapids-dungeon-entry river">
     <h3>梦魇 · Nightmare</h3>
     <div class="meta"><span class="status">当前开放</span><span>推荐等级 Lv.40</span></div>
     <blockquote>深夜的河水漆黑如墨，吞没了古道的尽头。若山洞不是出口，那它究竟通向何处</blockquote>
-    <p class="detail">尚未开放</p>
+    <p class="detail">在高台用 32 个河隘寻常材料召唤河雾怨魄，在水面用 128 个召唤晦渊司祭。</p>
+  </div>
+
+  <div class="rapids-dungeon-entry river">
+    <h3>死魇 · DeathMare</h3>
+    <div class="meta"><span class="status">当前开放</span><span>入场等级 Lv.80</span></div>
+    <blockquote>死魇笼罩古道，河水吞没了最后的回声。</blockquote>
+    <p class="detail">在高台用 48 个河隘寻常材料召唤河雾怨魄，在水面用 192 个召唤晦渊司祭。两者均为 Lv.85。</p>
   </div>
 
   ## 谷垣
@@ -281,16 +295,30 @@
   <div class="rapids-dungeon-entry ridge">
     <h3>破晓 · Dawn</h3>
     <div class="meta"><span class="status">当前开放</span><span>推荐等级 Lv.56</span></div>
-    <blockquote>谷垣当前开放的最高难度，面向准备继续推进空庭装备路线的玩家。</blockquote>
-    <p class="detail">该难度已配置常规怪物、Elite 与 Essence 的自然生成；历史回响召唤点目前未开放。</p>
+    <blockquote>空庭积水映着天色，残存的雷声渐渐远去。</blockquote>
+    <p class="detail">在后山用 32 个谷垣寻常材料召唤裂庭震兽，在水面用 64 个召唤镇岳玄犀。首次前往苔墟前，记得击杀镇岳玄犀。</p>
+  </div>
+
+  <div class="rapids-dungeon-entry ridge">
+    <h3>梦魇 · Nightmare</h3>
+    <div class="meta"><span class="status">当前开放</span><span>推荐等级 Lv.60</span></div>
+    <blockquote>群山闭合了来路，城镇在黑暗中不断延伸。</blockquote>
+    <p class="detail">在水面用 128 个谷垣寻常材料可召唤 Lv.60 镇岳玄犀（Final）。</p>
+  </div>
+
+  <div class="rapids-dungeon-entry ridge">
+    <h3>死魇 · DeathMare</h3>
+    <div class="meta"><span class="status">当前开放</span><span>入场等级 Lv.80</span></div>
+    <blockquote>死魇笼罩旧垣，连雷光都成了葬送的预兆。</blockquote>
+    <p class="detail">在后山用 48 个谷垣寻常材料召唤裂庭震兽，在水面用 192 个召唤镇岳玄犀。两者均为 Lv.85。</p>
   </div>
 
   ## 苔墟
 
   <p>古老的石垣早已布满青苔，唯独春天从未离开。</p>
 
-  <p>在花园叩击历史回响可召唤缠根古卫。露苔绒、裂纹砖片和荆棘刺可以混合缴纳。破晓难度下，若想在花园和花台各召唤一次，请带足 <strong>96 个</strong>寻常材料。两个召唤点各有 5 分钟冷却。</p>
-  <p>梦魇与死魇暂未开放。可查阅<a href="#/rapids/mobsinfo?id=缠根古卫">怪物技能</a>和<a href="#/rapids/materials?id=苔墟材料">余芳打造需求</a>。</p>
+  <p>首次进入需达到 Lv.61、解锁苔墟初涉回忆，并击杀过谷垣的镇岳玄犀。花园和花台的历史回响可混合缴纳露苔绒、裂纹砖片和荆棘刺，各有 5 分钟冷却。想在两处各召唤一次，破晓需带 <strong>96 个</strong>寻常材料，梦魇需带 <strong>160 个</strong>，死魇需带 <strong>240 个</strong>。</p>
+  <p><a href="#/rapids/mobsinfo?id=缠根古卫">缠根古卫</a> · <a href="#/rapids/mobsinfo?id=万芳之主">万芳之主</a> · <a href="#/rapids/materials?id=苔墟材料">余芳打造需求</a> · <a href="#/rapids/dungeonmechanics?id=苔墟奇遇与遗物调查">苔墟奇遇与遗物调查</a></p>
 
   <div class="rapids-dungeon-entry moss">
     <h3>初涉 · Foray</h3>
@@ -319,5 +347,23 @@
     <blockquote>盘根抬起石阶，万芳之主在花冠下苏醒。</blockquote>
     <p class="detail"><strong>花园</strong> · 32 个苔墟寻常材料可召唤 Lv.80 缠根古卫（Essence）。</p>
     <p class="detail"><strong>花台</strong> · 64 个苔墟寻常材料可召唤 Lv.80 万芳之主（Final）。</p>
+  </div>
+
+  <div class="rapids-dungeon-entry moss">
+    <h3>梦魇 · Nightmare</h3>
+    <div class="meta"><span class="status">当前开放</span><span>入场等级 Lv.80</span></div>
+    <blockquote>花萤的微光渐次熄灭，整座园子屏住了呼吸。</blockquote>
+    <p class="detail">先击杀万芳之主，并以 Tier 6 通关苔墟破晓 3 次。</p>
+    <p class="detail"><strong>花园</strong> · 32 个苔墟寻常材料可召唤 Lv.80 缠根古卫（Essence）。</p>
+    <p class="detail"><strong>花台</strong> · 128 个苔墟寻常材料可召唤 Lv.80 万芳之主（Final）。</p>
+  </div>
+
+  <div class="rapids-dungeon-entry moss">
+    <h3>死魇 · DeathMare</h3>
+    <div class="meta"><span class="status">当前开放</span><span>入场等级 Lv.80</span></div>
+    <blockquote>最后一粒种子落下，旧日的花园又一次盛开。</blockquote>
+    <p class="detail">需有万芳之主击杀记录，且以 Tier 6 通关苔墟梦魇 3 次。死魇没有常规宝箱和碎石，奇遇改为战斗目标。</p>
+    <p class="detail"><strong>花园</strong> · 48 个苔墟寻常材料可召唤 Lv.85 缠根古卫（Essence）。</p>
+    <p class="detail"><strong>花台</strong> · 192 个苔墟寻常材料可召唤 Lv.85 万芳之主（Final）。</p>
   </div>
 </div>
